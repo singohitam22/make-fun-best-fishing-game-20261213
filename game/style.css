@@ -1,0 +1,10 @@
+/* Lanternmere page frame: the lake canvas fills the window, letterboxed. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #101623; height: 100%; }
+body { display: grid; place-items: center; overflow: hidden;
+  font-family: Georgia, 'Times New Roman', serif; }
+#stage { width: min(100vw, 160vh); aspect-ratio: 8 / 5; }
+canvas#lake { display: block; width: 100%; height: 100%;
+  border-radius: 6px; box-shadow: 0 18px 60px rgba(0,0,0,.55);
+  cursor: pointer; touch-action: none; user-select: none; }
+@media (max-width: 700px) { #stage { width: 100vw; } canvas#lake { border-radius: 0; } }
